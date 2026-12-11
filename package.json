@@ -1,0 +1,1 @@
+{ "name": "bibliogest", "version": "1.0.0", "description": "Mini-projet TP Outils de travail collaboratif", "scripts": { "test": "node --test tests/library.test.js" } }
